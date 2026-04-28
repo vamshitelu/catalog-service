@@ -1,0 +1,16 @@
+spring:
+  mongodb:
+    uri: mongodb://host.docker.internal:27017/catalogdb
+  application:
+    name: catalog-service
+
+
+server:
+  port: 8081
+  address: 0.0.0.0
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
